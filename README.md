@@ -88,5 +88,5 @@ I am particularly interested in exploring advanced AI systems and applying machi
 ## 📫 Connect With Me
 
 - **GitHub:** [usamaellahi2022-code](https://github.com/usamaellahi2022-code)
-- **LinkedIn:** ## 📫 Connect With Me
+- **LinkedIn:** ## www.linkedin.com/in/usama-ellahi-64ba27306
 
